@@ -1,0 +1,19 @@
+student_id,name,dept_name,overall_pct,recent_2w_pct,trend_slope,max_consecutive_absent,risk_flag,risk_reasons
+STU024,Shaurya Loke,ECE,30.77,66.67,-0.002,11,True,Attendance below 75% (30.8%); Had 11 consecutive absent days
+STU014,Jeet Radhakrishnan,CS,32.05,11.11,0.0179,16,True,Attendance below 75% (32.0%); Recent 2-week attendance very low (11.1%); Had 16 consecutive absent days
+STU023,Kamala Pant,ECE,43.59,44.44,0.0134,7,True,Attendance below 75% (43.6%); Recent 2-week attendance very low (44.4%); Had 7 consecutive absent days
+STU005,Arunima Ahuja,CS,48.72,44.44,0.0086,6,True,Attendance below 75% (48.7%); Recent 2-week attendance very low (44.4%); Had 6 consecutive absent days
+STU043,Imaran Dua,Civil,50.0,22.22,0.0085,6,True,Attendance below 75% (50.0%); Recent 2-week attendance very low (22.2%); Had 6 consecutive absent days
+STU039,Mohini Pathak,ME,53.85,44.44,0.0194,6,True,Attendance below 75% (53.9%); Recent 2-week attendance very low (44.4%); Had 6 consecutive absent days
+STU042,Gavin Batta,Civil,58.97,55.56,0.0081,5,True,Attendance below 75% (59.0%); Recent 2-week attendance very low (55.6%); Had 5 consecutive absent days
+STU044,Nathaniel Sami,Civil,58.97,44.44,0.0067,5,True,Attendance below 75% (59.0%); Recent 2-week attendance very low (44.4%); Had 5 consecutive absent days
+STU016,Janaki Handa,ECE,62.82,77.78,0.0011,6,True,Attendance below 75% (62.8%); Had 6 consecutive absent days
+STU015,Farhan Memon,CS,65.38,33.33,0.0169,4,True,Attendance below 75% (65.4%); Recent 2-week attendance very low (33.3%)
+STU035,Meghana Shanker,ME,66.67,77.78,0.02,6,True,Attendance below 75% (66.7%); Had 6 consecutive absent days
+STU030,Veer Balay,ME,69.23,88.89,0.0094,3,True,Attendance below 75% (69.2%)
+STU046,Lakshmi Sidhu,Civil,69.23,55.56,-0.0025,3,True,Attendance below 75% (69.2%); Recent 2-week attendance very low (55.6%)
+STU040,Theodore Devi,ME,71.79,77.78,-0.0016,4,True,Attendance below 75% (71.8%)
+STU018,Vedant Mann,ECE,74.36,77.78,0.005,3,True,Attendance below 75% (74.4%)
+STU021,Arunima Setty,ECE,74.36,22.22,0.0175,4,True,Attendance below 75% (74.4%); Recent 2-week attendance very low (22.2%)
+STU045,Devansh Rajan,Civil,75.64,55.56,0.0107,3,True,Recent 2-week attendance very low (55.6%)
+STU022,Janya Gaba,ECE,79.49,66.67,-0.0108,2,True,Below 80% with declining trend (slope: -0.0108)
